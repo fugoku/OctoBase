@@ -1,5 +1,8 @@
 import w from 'nextra';
 import * as dotenv from 'dotenv';
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 const env = dotenv.config().parsed || {};
 const DEBUG_LOCAL = process.env.DEBUG_LOCAL || env.DEBUG_LOCAL;

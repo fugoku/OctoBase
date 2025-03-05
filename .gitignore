@@ -1,6 +1,5 @@
 target
 .turbo
-.env
 .DS_Store
 *.db*
 /data/*
